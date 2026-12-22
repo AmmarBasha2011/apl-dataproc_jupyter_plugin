@@ -1,0 +1,20 @@
+{
+  "name": "dataproc_jupyter_plugin",
+  "package": "dataproc-jupyter-plugin",
+  "version": "1.0.0",
+  "title": "مكتبة dataproc_jupyter_plugin للغة APL",
+  "description": "مكتبة dataproc_jupyter_plugin للغة APL. كلمات عربية للغة APL تلف حزمة dataproc_jupyter_plugin.",
+  "entry": "dataproc_jupyter_plugin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dataproc-jupyter-plugin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dataproc_jupyter_plugin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dataproc_jupyter_plugin"
+}
