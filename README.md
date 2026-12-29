@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة dataproc_jupyter_plugin للغة APL
 
 مكتبة dataproc_jupyter_plugin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dataproc_jupyter_plugin`.
